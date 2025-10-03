@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Our Wedding — Dave & Fer (Plus)</title>
+  <meta name="description" content="Plus Wedding Website for Dave & Fer — Basic features + music player, Google Map, and 6‑image gallery." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles-mobi.css" media="(max-width: 768px)" />
+</head>
+<body>
+  <!-- Header / Logo -->
+  <header class="site-header">
+    <div class="container row">
+      <img src="data/logo.png" alt="Wedding Logo" class="logo" onerror="this.style.display='none'">
+      <div class="names-date">
+        <h1 class="brand">Dave &amp; Fer</h1>
+        <p class="date">October 31, 2025 · Reynosa, Tamps.</p>
+      </div>
+      <nav class="top-nav">
+        <a href="#details">Details</a>
+        <a href="#rsvp">RSVP</a>
+        <a href="#music">Music</a>
+        <a href="#map">Map</a>
+        <a href="#gallery">Photos</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" role="banner" aria-label="Hero">
+    <div class="hero-overlay">
+      <div class="hero-inner">
+        <h2 class="hero-title">We’re getting married</h2>
+        <p class="hero-sub">Join us for our special day</p>
+        <a class="btn primary" href="#rsvp">RSVP</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Countdown -->
+  <section class="countdown" id="countdown">
+    <div class="container">
+      <h3 class="section-title">Countdown to the Big Day</h3>
+      <div class="timer" aria-live="polite">
+        <div class="tbox"><span id="days">00</span><small>Days</small></div>
+        <div class="tbox"><span id="hours">00</span><small>Hours</small></div>
+        <div class="tbox"><span id="minutes">00</span><small>Minutes</small></div>
+        <div class="tbox"><span id="seconds">00</span><small>Seconds</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wedding Information -->
+  <section class="details" id="details">
+    <div class="container">
+      <h3 class="section-title">Wedding Information</h3>
+
+      <div class="cards">
+        <article class="card">
+          <h4>Ceremony</h4>
+          <p><strong>Time:</strong> 8:00 PM</p>
+          <p><strong>Dress code:</strong> Semi-formal</p>
+          <p><strong>Notes:</strong> Please arrive 20 minutes early.</p>
+        </article>
+
+        <article class="card">
+          <h4>Reception</h4>
+          <p><strong>Starts:</strong> 9:00 PM</p>
+          <p><strong>Ends:</strong> 3:00 AM</p>
+          <p><strong>Location:</strong> Palapa Ralhi, Reynosa, Tamps.</p>
+        </article>
+
+        <article class="card">
+          <h4>Gifts / Registry</h4>
+          <p>Your presence is the best gift. If you’d like to give, we gratefully accept envelopes 💌.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Music Player -->
+  <section class="music" id="music" aria-label="Music Player">
+    <div class="container music-wrap">
+      <div class="music-text">
+        <h3 class="section-title">A Song for Us</h3>
+        <p class="muted">Press 'Play' to listen to our song! ❤️</p>
+      </div>
+      <audio id="wedding-audio" controls preload="metadata">
+        <source src="data/Christina Perri - A Thousand Years (PianoCello Cover).mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+    </div>
+  </section>
+
+  <!-- Google Map (venue) -->
+  <section class="map" id="map" aria-label="Venue Map">
+    <div class="container">
+      <h3 class="section-title">Wedding Venue</h3>
+      <p class="muted">Palapa Ralhi, Reynosa, Tamaulipas</p>
+      <div class="map-embed">
+        <!-- You can update the q= query to your exact venue name/address -->
+        <iframe
+          title="Venue Map"
+          loading="lazy"
+          allowfullscreen
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Palapa%20Ralhi%20Reynosa&output=embed">
+        </iframe>
+      </div>
+      <div class="map-actions">
+        <a class="btn secondary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Palapa+Ralhi+Reynosa">Open in Google Maps</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bottom Gallery (6 images) -->
+  <section class="gallery" id="gallery" aria-label="Photo Gallery">
+    <div class="container">
+      <h3 class="section-title">Memories</h3>
+      <div class="grid-6">
+        <img src="https://picsum.photos/id/237/200/300" alt="Our photo 1" loading="lazy" onerror="this.style.display='none'">
+        <img src="https://picsum.photos/id/237/200/300" alt="Our photo 1" loading="lazy" onerror="this.style.display='none'">
+        <img src="https://picsum.photos/id/237/200/300" alt="Our photo 1" loading="lazy" onerror="this.style.display='none'">
+        <img src="https://picsum.photos/id/237/200/300" alt="Our photo 1" loading="lazy" onerror="this.style.display='none'">
+        <img src="https://picsum.photos/id/237/200/300" alt="Our photo 1" loading="lazy" onerror="this.style.display='none'">
+        <img src="https://picsum.photos/id/237/200/300" alt="Our photo 1" loading="lazy" onerror="this.style.display='none'">
+      </div>
+    </div>
+  </section>
+
+  <!-- RSVP -->
+  <section class="rsvp" id="rsvp">
+    <div class="container">
+      <h3 class="section-title">RSVP</h3>
+      <p>Please let us know if you’ll join us.</p>
+      <!-- Replace the link below with your actual RSVP form/site -->
+      <a class="btn secondary" href="#" aria-label="Open RSVP form">Open RSVP Form</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Dave &amp; Fer · With love and gratitude</p>
+    </div>
+  </footer>
+
+  <script>
+    window.COUNTDOWN_TARGET = "2025-10-31T20:00:00-05:00"; // Ceremony start in America/Chicago
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
